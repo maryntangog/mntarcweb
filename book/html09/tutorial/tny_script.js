@@ -24,8 +24,9 @@ function runClock() {
    var timeStr = currentDay.toLocaleTimeString();
 
    /* Display the current date and time */
-   document.getElementById("dateNow").innerHTML = dateStr + "<br />" + timeStr;
-
+   document.getElementById("dateNow").innerHTML = 
+      dateStr + "<br />" + timeStr;
+   
    /* Calculate the days until January 1st */
    var newYear = new Date("January 1, 2021");
    var nextYear = currentDay.getFullYear() + 1;
@@ -42,8 +43,8 @@ function runClock() {
    /* Display the time left until New Year's Eve*/
    document.getElementById("days").textContent = Math.floor(daysLeft);
    document.getElementById("hrs").textContent = Math.floor(hrsLeft);
-   document.getElementById("min").textContent = Math.floor(minsLeft);
-   document.getElementById("sec").textContent = math.floor(secsLeft);
+   document.getElementById("mins").textContent = Math.floor(minsLeft);
+   document.getElementById("secs").textContent = Math.floor(secsLeft);
 
 }
 
